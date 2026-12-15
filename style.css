@@ -454,8 +454,6 @@ text-decoration: none;
 
 
 
-
-
 /* =========================================
    Desktop View (Show desktop links, hide menu icon)
    ========================================= */
@@ -495,13 +493,29 @@ text-decoration: none;
     cursor: pointer;
   }
 
-  /* Hero Slider */
+  /* Hero Slider & Inside Text Size */
   .slidebar {
-    height: 220px;
+    height: 200px;
   }
 
+  .ad-box-1 {
+    padding: 0 35px;
+    gap: 6px;
+  }
+
+  .ad-box-1 h1,
   .ad-box-1 h2 {
-    font-size: 20px;
+    font-size: 16px;
+    line-height: 1.2;
+  }
+
+  .ad-box-1 p {
+    font-size: 12px;
+  }
+
+  .ad-box button {
+    font-size: 11px;
+    padding: 5px 10px;
   }
 
   /* Brands */
@@ -581,24 +595,18 @@ text-decoration: none;
     padding: 25px 20px;
   }
 
-  /* Collections Page */
+  /* Collections Page - Remove Checkbox Sidebar */
   .col {
     flex-direction: column;
-    gap: 15px;
     padding: 0 15px;
   }
 
   .col-b1 {
-    flex-direction: row;
-    flex-wrap: wrap;
-    gap: 15px;
-    border-right: none;
-    border-bottom: solid black 2px;
-    padding: 10px 0;
+    display: none;
   }
 
   .input1 {
-    width: 100%;
+    width: 95%;
   }
 
   .c-p1 {
@@ -636,6 +644,7 @@ text-decoration: none;
     flex-basis: 100%;
   }
 }
+
 
 
 
