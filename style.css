@@ -454,9 +454,7 @@ text-decoration: none;
 
 
 
-/* =========================================
-   Desktop View (Show desktop links, hide menu icon)
-   ========================================= */
+
 @media screen and (min-width: 769px) {
   .navbar-2_2 {
     display: flex;
@@ -467,9 +465,10 @@ text-decoration: none;
   }
 }
 
-/* =========================================
-   Tablet & Mobile View (Screens <= 768px)
-   ========================================= */
+
+
+
+
 @media screen and (max-width: 768px) {
   body {
     overflow-x: hidden;
@@ -628,9 +627,10 @@ text-decoration: none;
   }
 }
 
-/* =========================================
-   Small Mobile Phones (Screens <= 480px)
-   ========================================= */
+
+
+
+
 @media screen and (max-width: 480px) {
   .new-1 {
     width: 100%;
